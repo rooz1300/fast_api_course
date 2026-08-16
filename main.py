@@ -7,10 +7,10 @@ app = FastAPI()
 app = FastAPI()
 
 # Define a GET endpoint at the root path
-@app.get("/")
-async def read_root():
+@app.get("/blog/{slug}")
+async def read_root(slug: str, is_private: bool ):
     # Return a JSON response with a greeting message
-    return {"Hello": "World"}
+    return {"Hello": "World", "slug": slug, "is_private": is_private}
 
 if __name__ == "__main__":
     # Run the FastAPI application using Uvicorn server
