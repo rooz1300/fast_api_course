@@ -53,12 +53,14 @@
     "titleBar.inactiveForeground": "#e7e7e799",
     "editor.background": "#000000"
   },
-  "workbench.colorTheme": "Default Dark+",
+  "workbench.colorTheme": "Dark+",
   "workbench.editorAssociations": {
     "*.dump": "default"
   },
   // "workbench.iconTheme": "vscode-icons",
   "peacock.color": "#0059a0",
   "terminal.integrated.fontFamily": "MesloLGS NF",
-  "tabnine.experimentalAutoImports": true
+  "tabnine.experimentalAutoImports": true,
+  "python-envs.defaultEnvManager": "ms-python.python:conda",
+  "python-envs.defaultPackageManager": "ms-python.python:conda"
 }
